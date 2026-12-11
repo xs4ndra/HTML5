@@ -1,4 +1,70 @@
+/*üldine */
 *{
-background-color: pink;
+font-family: arial, helverica, sans-serif;
+padding: 0;
+margin: 0;
+}
 
+body{
+    background-color:pink;
+}
+
+/* Kogus */
+.container {
+    max-width: 800px;
+    margin: auto;
+    background-color: #fff;
+}
+
+/* Päis */
+.header {
+    background-color: #dfa6dc;
+    color: #fff;
+    line-height: 100px;
+    padding-left: 20px;
+}
+
+.nav {
+    background-color: #f1dff1;
+    display: block;
+    list-style-type: none;
+    height: 60px;
+    line-height: 60px;
+
+}
+
+.nav li {
+   float: left;
+   padding-left: 20px;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+    color: #f1a1e0;
+}
+
+/* Sisu */
+.content {
+    padding: 20px;
+    line-height: 24px;
+}
+
+h2, p {
+   margin: 20px;
+}
+
+.content img {
+   width: 100%;
+}
+
+.content ul {
+ margin-left: 20px;
+}
+
+/* Jalus */
+.footer {
+    background-color: #dfa6dc;
+    color: #fff;
+    line-height: 100px;
+  
 }
