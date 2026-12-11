@@ -6,12 +6,26 @@
     <title>Harjutus10</title>
     <h1>Õilaste registreerimisvorm</h1>
     <form method="get" action="#">
+        <fieldset>
         <label for="enimi">Eesnimi</label><br>
         <input type="text" name="enimi" id="enimi" placeholder="nt Sandra" maxlength="30">
-<br>
+        <br>
+        <label for="pnimi">Perenimi</label>
+        <br>
+        <input type="text" name="pnimi" id="pnimi" placeholder="nt Tamm" maxlength="30">
+        <br>
+        <label for="kp">Sünnikuupäev</label><br>
+        <input type="date" id="kp" name="kp" min="1950-01-01" max="2025-12-31" required>
+        <br>
+        <input type="radio" name="sugu">Mees
+        <input type="radio" name="sugu">Naine
+        <input type="radio" name="sugu">Muu
+        <br>
         <button type="submit">Saada</button>
         <button type="reset">Tühjenda</button>
 
+        <br>
+    </fieldset>
     </form>
 </head>
 <body>
